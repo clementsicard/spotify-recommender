@@ -1,0 +1,8 @@
+services:
+  db:
+    image: chromadb/chroma
+    container_name: chroma-db-recommender
+    ports:
+      - 8000:8000
+    volumes:
+      - ./chroma-data:/data

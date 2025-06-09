@@ -1,0 +1,8 @@
+ollama:
+  host: localhost
+  port: 11434
+  embedding_model: nomic-embed-text
+
+db:
+  host: localhost
+  port: 8000

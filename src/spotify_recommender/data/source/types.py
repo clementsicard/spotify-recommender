@@ -72,6 +72,12 @@ class DiscretizableField(pyd.BaseModel):
         )
 
 
+class DiscretizableFieldWithAdjective(DiscretizableField):
+    """Extends the DiscretizableField class with an adjective."""
+
+    adjective: str
+
+
 class SpotifyTrack(pyd.BaseModel):
     """Class to represent a Spotify track, as present in the dataset."""
 
@@ -135,3 +141,17 @@ class SpotifyTrack(pyd.BaseModel):
     def __str__(self) -> str:
         """String representation of the object."""
         return repr(self)
+
+
+ExtendedSpotifyTrack = pyd.create_model(
+    "ExtendedSpotifyTrack",
+    **{
+        field_name: Annotated[
+            field_info.annotation
+            if field_info.annotation != DiscretizableField
+            else DiscretizableFieldWithAdjective,
+            field_info,
+        ]
+        for field_name, field_info in SpotifyTrack.model_fields.items()
+    },
+)

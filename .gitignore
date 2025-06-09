@@ -191,3 +191,6 @@ Temporary Items
 
 test-results/
 notebooks/
+
+# Chroma-db data
+chroma-data/

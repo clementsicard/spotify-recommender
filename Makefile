@@ -97,3 +97,7 @@ install:
 test:
 	$(PYTEST) --cov -n auto --dist loadgroup --junit-xml=$(TEST_RESULTS_FOLDER)/tests.xml --html=$(TEST_RESULTS_FOLDER)/tests.html --self-contained-html
 	$(UV_RUN) coverage-badge -o assets/coverage.svg -f
+
+.PHONY: db
+db:
+	docker run -v ./chroma-data:/data -p 8000:8000 chromadb/chroma

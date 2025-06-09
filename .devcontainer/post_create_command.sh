@@ -1,3 +1,5 @@
+#!/bin/bash
+
 MODEL_NAME=nomic-embed-text
 
 uv sync --frozen

@@ -1,11 +1,13 @@
 [project]
 dependencies = [
+    "chromadb>=1.0.12",
     "click>=8.1.8",
     "datasets>=3.6.0",
     "etils[epath]>=1.12.2",
     "loguru",
     "ollama>=0.4.8",
     "polars>=1.29.0",
+    "pyyaml>=6.0.2",
     "torch>=2.7.0",
 ]
 description = "Natural language recommender for Spotify"
