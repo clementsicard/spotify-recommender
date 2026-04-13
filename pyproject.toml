@@ -7,7 +7,7 @@ dependencies = [
     "loguru",
     "ollama>=0.4.8",
     "polars>=1.29.0",
-    "pyyaml>=6.0.2",
+    "pyyaml>=6.0.3",
     "torch>=2.7.0",
 ]
 description = "Natural language recommender for Spotify"
